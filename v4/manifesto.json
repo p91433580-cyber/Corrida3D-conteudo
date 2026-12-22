@@ -1,0 +1,107 @@
+{
+ "arquivo": "Corrida3D-conteudo-1.6.0.pck",
+ "partes": [
+  {
+   "nome": "parte_00",
+   "tamanho": 95000000,
+   "sha256": "9d9fe5634d4919b1a9269b88172e601c98345b91c859ba45d50733e320acd6d0"
+  },
+  {
+   "nome": "parte_01",
+   "tamanho": 95000000,
+   "sha256": "7ed9d119c7e73d7bccf4ffbbd9449e1053921b2b69aa9b6a98a5ed74a534f1e3"
+  },
+  {
+   "nome": "parte_02",
+   "tamanho": 95000000,
+   "sha256": "eea39df6a79c50e8743bbd52c93a9df40234ac7d2a2323e6091b90c245ad53b5"
+  },
+  {
+   "nome": "parte_03",
+   "tamanho": 95000000,
+   "sha256": "713f7876366e406d906c3e147b0d18df25f8bbe3ace5e7898f888542324c3502"
+  },
+  {
+   "nome": "parte_04",
+   "tamanho": 95000000,
+   "sha256": "35ad85fd14c250cf1b8657ed3b2d068430fa9660db17681ee93acf78b388e3c1"
+  },
+  {
+   "nome": "parte_05",
+   "tamanho": 95000000,
+   "sha256": "f8817419181c1e10d7d7227a5f2ac65302e682b63a30bfce1b12c379acba0551"
+  },
+  {
+   "nome": "parte_06",
+   "tamanho": 95000000,
+   "sha256": "dd6cdf91e04179796a3611cd52a1f67820f421b682b97fe87a4290bad78d48ff"
+  },
+  {
+   "nome": "parte_07",
+   "tamanho": 95000000,
+   "sha256": "b49d2589bf83b8ee6f9dc6d62d8241726ece999a8cb5e223035a0afebd10bd8c"
+  },
+  {
+   "nome": "parte_08",
+   "tamanho": 95000000,
+   "sha256": "854a063722fda1986c62c71921ec824bc2ba3906f6d423dfb92206f27721fa4c"
+  },
+  {
+   "nome": "parte_09",
+   "tamanho": 95000000,
+   "sha256": "f2ee5653348a288632381bc5609bfc32cf548a9f9cf4a979eb4388c42b0d0aaa"
+  },
+  {
+   "nome": "parte_10",
+   "tamanho": 95000000,
+   "sha256": "ababb726453b411cd127293274a41617b553b6fbfa673e2a3bb418d0e9ffd679"
+  },
+  {
+   "nome": "parte_11",
+   "tamanho": 95000000,
+   "sha256": "76fb58351fbe162632a4a06f1004ab710118cdde6e312eee7f187ba2d539aa63"
+  },
+  {
+   "nome": "parte_12",
+   "tamanho": 95000000,
+   "sha256": "4277203f699b6cd6026d416566b109d083414f9d4a1b573aaffa4c2bec3467bc"
+  },
+  {
+   "nome": "parte_13",
+   "tamanho": 95000000,
+   "sha256": "6b0b89ea94c31987d1e46f53b7c29c1f1580da2dde197e6e75812610325214ed"
+  },
+  {
+   "nome": "parte_14",
+   "tamanho": 95000000,
+   "sha256": "78a338a272e3bc69a3244b6f3c34bf6f7ac10b4fbcbb04c8157105f983867e52"
+  },
+  {
+   "nome": "parte_15",
+   "tamanho": 95000000,
+   "sha256": "6836e988521b40ee6835aa6f11c33ec3272d5fbb0c171a5ad1c8f26415327d62"
+  },
+  {
+   "nome": "parte_16",
+   "tamanho": 95000000,
+   "sha256": "40cf3a195612f9dd37c72b74c0a66be3a72fa6287c55bc5522f06936a82a47c9"
+  },
+  {
+   "nome": "parte_17",
+   "tamanho": 95000000,
+   "sha256": "3a9aa67dac8a1c0f08378c65645db01151d3e2ee35740244c648a17b2bb2d5f2"
+  },
+  {
+   "nome": "parte_18",
+   "tamanho": 95000000,
+   "sha256": "d1d7e53e7cbc5d49bf903597634db71adf8ad79564e2bbd71e9d878004db9545"
+  },
+  {
+   "nome": "parte_19",
+   "tamanho": 44114856,
+   "sha256": "d4f4d062ff41527b22e2d0454a6393884af98c2f3a6f01782dcc7ecae1f4373f"
+  }
+ ],
+ "tamanho": 1849114856,
+ "sha256": "f22cc69599e531daed1c8d8c3ca101d90b697c10d425ccfbf692edf3074cca39"
+}
