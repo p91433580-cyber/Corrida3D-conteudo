@@ -1,0 +1,42 @@
+{
+ "arquivo": "Corrida3D-conteudo-1.7.0.pck",
+ "partes": [
+  {
+   "nome": "parte_00",
+   "tamanho": 95000000,
+   "sha256": "68b987d1b606b4cef6e485f5528c9d5803c63e3d5380faefffd92d3f10c09be6"
+  },
+  {
+   "nome": "parte_01",
+   "tamanho": 95000000,
+   "sha256": "6e7a105230425d98f4f0ca68fa9cc6b51bdf43e19f3adda16d3c70c78ac0ef34"
+  },
+  {
+   "nome": "parte_02",
+   "tamanho": 95000000,
+   "sha256": "21633d5fa4ba108b171edd33ecf631effda4de39950c353eb94a265933631107"
+  },
+  {
+   "nome": "parte_03",
+   "tamanho": 95000000,
+   "sha256": "69741420940f3150792af62d468591a276af7aac052cab2390bede86b482381f"
+  },
+  {
+   "nome": "parte_04",
+   "tamanho": 95000000,
+   "sha256": "8941bbda1f277a1d2cf92cb459f290444b9c9d2afcd55493358d3d638a311343"
+  },
+  {
+   "nome": "parte_05",
+   "tamanho": 95000000,
+   "sha256": "b2514ed5dae3eeb26f9015caf51b35c1df117b15d0d4cfab2b5876429429426e"
+  },
+  {
+   "nome": "parte_06",
+   "tamanho": 24969020,
+   "sha256": "57760db3cd2429c037c86375f24a862388cefe692a3eaa24fe54537bf5a88b9d"
+  }
+ ],
+ "tamanho": 594969020,
+ "sha256": "07af9b6663be21455cfa4e5338ce00840ea7ee40f3354a3bad41b8e8522ab40f"
+}
