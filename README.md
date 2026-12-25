@@ -5,6 +5,9 @@ Este repositório guarda só o pacote de conteúdo completo do jogo Corrida 3D
 O jogo (versão 1.4.0 ou mais nova) baixa as partes pelo botão "Baixar gráficos completos" no lobby,
 confere cada uma (SHA-256 em `v2/manifesto.json`) e junta tudo no armazenamento do app.
 
+- **1.17.0 (pasta `v8`)**: `Corrida3D-conteudo-1.17.0.pck`, 595.124.952 bytes, 7 partes.
+  SHA-256: `6bedb72701d4be566fbc4d9a9cea14162ded45c56ecad3f67795b0cb8128f7de`.
+  Karts HD novos (para-lamas inteiros, mesmo kart na corrida e no lobby). A pasta `v7` continua para a 1.16.1.
 - **1.5.0 (pasta `v3`)**: `Corrida3D-conteudo-1.5.0.pck`, 2.287.692.716 bytes, 25 partes.
   SHA-256: `7791c2b599adfaf0eeb1501dbb1e5006c3951747fc3e701efd47f721c386fcab`.
   Inclui também os karts com piloto embutido e os objetos de perto das pistas em alta resolução.
